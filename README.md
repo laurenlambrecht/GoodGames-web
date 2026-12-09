@@ -1,2 +1,2 @@
 **GoodGame Website**
-[https://www.joingoodgame.com](https://www.joingoodgame.com)
+[https://joingoodgame.com](https://joingoodgame.com)
