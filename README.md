@@ -1,2 +1,2 @@
-**GoodGames Website HTML**
-[https://laurenlambrecht.github.io/GoodGames/ ](https://laurenlambrecht.github.io/GoodGames-web/)
+**GoodGame Website**
+[https://www.joingoodgame.com](https://www.joingoodgame.com)
